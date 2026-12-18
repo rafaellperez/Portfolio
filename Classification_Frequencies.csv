@@ -1,0 +1,5 @@
+,Cat_Velocidad,Cat_Velocidad,Cat_Velocidad,Cat_Alcohol,Cat_Alcohol,Cat_Alcohol,Cat_Senales,Cat_Senales,Cat_Senales,Cat_Carril,Cat_Carril,Cat_Carril,Cat_Peatones,Cat_Peatones,Cat_Peatones
+,count,sum,mean,count,sum,mean,count,sum,mean,count,sum,mean,count,sum,mean
+City,,,,,,,,,,,,,,,
+San Diego,7750,1000,0.12903225806451613,7750,526,0.06787096774193549,7750,2189,0.2824516129032258,7750,3365,0.4341935483870968,7750,363,0.046838709677419356
+Tijuana,5858,1054,0.1799248890406282,5858,3,0.0005121201775349949,5858,330,0.05633321952884943,5858,1647,0.28115397746671217,5858,1116,0.1905087060430181

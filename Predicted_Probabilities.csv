@@ -1,0 +1,5 @@
+City,Speed_Category,Average_Predicted_Probability
+Tijuana,No speed keyword,0.3749665812115362
+Tijuana,Speed keyword,0.22743252753944943
+San Diego,No speed keyword,0.48769374011679245
+San Diego,Speed keyword,0.5643923930016099
